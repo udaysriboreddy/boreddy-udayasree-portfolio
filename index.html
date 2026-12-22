@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Boreddy Udayasree, M.Pharm in Pharmaceutics — pharmaceutical research, analytical R&D, formulation development, clinical research and pharmacovigilance.">
+<title>Boreddy Udayasree | M.Pharm · Pharmaceutical & Clinical Research</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#102a43;--navy2:#173f5f;--teal:#159a91;--mint:#e8f6f3;--ink:#203447;--muted:#617487;--line:#e3ebef;--paper:#f7fafb;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-family:Manrope,sans-serif;font-weight:800;color:var(--navy);letter-spacing:-.5px}.brand span{color:var(--teal)}nav{display:flex;gap:21px;flex-wrap:wrap;font-size:12px;font-weight:700;color:#526779}nav a:hover{color:var(--teal)}
+.hero{background:linear-gradient(120deg,#102a43 0%,#173f5f 62%,#126e70 100%);color:white;padding:82px 0 78px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:460px;height:460px;border:1px solid rgba(255,255,255,.12);border-radius:50%;right:-100px;top:-190px;box-shadow:0 0 0 45px rgba(255,255,255,.025),0 0 0 95px rgba(255,255,255,.02)}
+.hero-grid{display:grid;grid-template-columns:1.5fr .7fr;gap:55px;align-items:center;position:relative;z-index:1}
+.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#9de1d8;font-weight:700}.hero h1{font:800 clamp(38px,5.5vw,62px)/1.08 Manrope,sans-serif;letter-spacing:-2px;margin:17px 0}.hero h1 span{color:#8fe0d5}.hero .headline{font-size:14px;font-weight:700;line-height:1.7;color:#bde9e2;max-width:700px;margin:0 0 14px}.hero p{max-width:670px;color:#d6e4ec;font-size:15px;margin:0 0 26px}
+.actions{display:flex;gap:11px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border-radius:8px;font-size:12px;font-weight:700;transition:.2s}.btn-primary{background:#8fe0d5;color:#103247}.btn-primary:hover{background:white;transform:translateY(-2px)}.btn-outline{border:1px solid rgba(255,255,255,.45);color:white}.btn-outline:hover{background:rgba(255,255,255,.1)}
+.profile-card{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:25px;backdrop-filter:blur(8px)}.monogram{width:72px;height:72px;border-radius:18px;background:#d9f4ef;color:var(--navy);display:grid;place-items:center;font:800 25px Manrope;margin-bottom:17px}.profile-card .name{font:700 18px Manrope}.profile-card .degree{font-size:12px;color:#c9e1e6;margin-top:4px}.quick{border-top:1px solid rgba(255,255,255,.2);margin-top:17px;padding-top:14px;font-size:12px;color:#e0edf0}.quick div{margin:7px 0;overflow-wrap:anywhere}.quick b{color:#9de1d8;font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:-25px;position:relative;z-index:2}.stat{background:white;border:1px solid var(--line);border-radius:12px;padding:17px;text-align:center;box-shadow:0 10px 30px rgba(16,42,67,.05)}.stat strong{display:block;font:800 24px Manrope;color:var(--teal)}.stat span{font-size:11px;color:var(--muted);font-weight:600}
+section{padding:68px 0}.section-head{margin-bottom:27px}.kicker{font-size:10px;letter-spacing:2px;color:var(--teal);font-weight:800;text-transform:uppercase}.section-head h2{font:800 29px Manrope;color:var(--navy);letter-spacing:-.8px;margin:6px 0}.section-head p{margin:0;color:var(--muted);max-width:760px;font-size:14px}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:34px}.about-copy{font-size:14px;color:#4f6476}.focus-box{background:var(--mint);border:1px solid #d2ece6;border-radius:14px;padding:23px}.focus-box h3{font:700 15px Manrope;color:var(--navy);margin:0 0 12px}.focus-list{display:flex;flex-wrap:wrap;gap:8px}.pill{background:white;border:1px solid #d5e9e5;border-radius:30px;padding:7px 10px;font-size:11px;font-weight:700;color:#285d62}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card{background:white;border:1px solid var(--line);border-radius:13px;padding:21px;box-shadow:0 7px 24px rgba(16,42,67,.035)}.card h3{font:700 16px Manrope;color:var(--navy);margin:0 0 7px}.card p{font-size:12px;color:var(--muted);margin:0}.card ul{padding-left:17px;margin:10px 0 0;color:#4f6476;font-size:12px}.card li{margin:4px 0}.icon{width:34px;height:34px;border-radius:9px;background:var(--mint);display:grid;place-items:center;color:var(--teal);font-weight:800;font-size:12px;margin-bottom:12px}
+.timeline{border-left:2px solid #cfe7e3;margin-left:8px;padding-left:23px}.item{position:relative;padding:0 0 24px}.item:before{content:"";position:absolute;left:-31px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--teal);border:3px solid var(--paper)}.item h3{font:700 16px Manrope;color:var(--navy);margin:0}.meta{font-size:10px;letter-spacing:.5px;color:var(--teal);font-weight:800;margin:4px 0 7px;text-transform:uppercase}.item p,.item li{font-size:12px;color:var(--muted)}.item ul{padding-left:17px;margin:5px 0}
+.project{border-top:3px solid var(--teal)}.project .tag{font-size:9px;letter-spacing:1.3px;text-transform:uppercase;color:var(--teal);font-weight:800}.project h3{margin-top:8px}.project ul{margin-bottom:0}
+.publications{display:grid;gap:12px}.pub{background:white;border:1px solid var(--line);border-radius:11px;padding:17px 19px;font-size:12px;color:#53697b}.pub b{color:var(--navy);font-size:13px}.pub small{display:block;color:var(--teal);font-weight:700;margin-top:5px}.pub a{display:inline-block;margin-top:8px;color:var(--teal);font-weight:700;text-decoration:underline}
+.cert{display:flex;align-items:center;gap:16px;background:linear-gradient(110deg,#e8f6f3,#fff);border:1px solid #d7ebe6;border-radius:14px;padding:20px}.cert-mark{width:48px;height:48px;flex:none;border-radius:13px;background:var(--teal);color:white;display:grid;place-items:center;font-size:21px}.cert h3{font:700 15px Manrope;color:var(--navy);margin:0}.cert p{font-size:11px;color:var(--muted);margin:4px 0}.cert a{color:var(--teal);font-weight:700;font-size:11px;text-decoration:underline}
+footer{background:var(--navy);color:white;padding:50px 0}.footer-grid{display:flex;justify-content:space-between;gap:28px;align-items:center}.footer-grid h2{font:800 23px Manrope;margin:8px 0}.footer-grid p{color:#c2d4df;margin:0;font-size:12px}.contact-links{display:flex;flex-direction:column;gap:8px;font-size:12px;color:#e1eef1}.contact-links a:hover{color:#8fe0d5}.fine{border-top:1px solid rgba(255,255,255,.16);margin-top:27px;padding-top:15px;color:#9eb4c2;font-size:10px}
+@media(max-width:800px){nav{gap:10px 14px}.hero-grid,.about-grid{grid-template-columns:1fr}.profile-card{max-width:460px}.stats{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:1fr}.hero{padding:60px 0}.footer-grid{display:block}.contact-links{margin-top:20px}}
+@media(max-width:520px){.wrap{width:min(100% - 28px,1120px)}.nav{padding:15px 0;align-items:flex-start;flex-direction:column}.hero h1{letter-spacing:-1.2px}.stats{gap:9px}.stat{padding:14px 8px}.stat strong{font-size:21px}section{padding:52px 0}.cert{align-items:flex-start}}
+@media print{header,.actions{display:none}.hero{padding:35px 0}.stats{margin-top:12px}section{padding:28px 0}body{background:white}.card,.stat{box-shadow:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home">UDAYASREE<span>.</span></a>
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#contact">Contact</a>
+  </nav>
+</div></header>
+
+<main id="home">
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow">Pharmaceutical Sciences · Research · Patient Safety</div>
+   <h1>Boreddy <span>Udayasree</span></h1>
+   <div class="headline">M.Pharm (Pharmaceutics) | Pharmacovigilance & Drug Safety | Clinical Data Management | Clinical Research | Regulatory Affairs | Formulation Development</div>
+   <p>Pharmaceutics postgraduate with a strong academic foundation, analytical R&D exposure and pharmaceutical research experience. Interested in contributing to quality-focused pharmaceutical development, clinical research and drug-safety functions.</p>
+   <div class="actions">
+    <a class="btn btn-primary" href="#research">Explore Research&nbsp; ↗</a>
+    <a class="btn btn-outline" href="mailto:udaysriboreddy@gmail.com">Contact Me</a>
+    <a class="btn btn-outline" href="https://www.linkedin.com/in/boreddy-udayasree" target="_blank" rel="noopener">LinkedIn Profile ↗</a>
+   </div>
+  </div>
+  <aside class="profile-card">
+   <div class="monogram">BU</div>
+   <div class="name">Boreddy Udayasree</div>
+   <div class="degree">Master of Pharmacy · Pharmaceutics</div>
+   <div class="quick">
+    <div><b>Location</b> · Hyderabad, Telangana, India</div>
+    <div><b>Email</b> · <a href="mailto:udaysriboreddy@gmail.com">udaysriboreddy@gmail.com</a></div>
+    <div><b>Phone</b> · <a href="tel:+919652131431">+91 96521 31431</a></div>
+    <div><b>LinkedIn</b> · <a href="https://www.linkedin.com/in/boreddy-udayasree" target="_blank" rel="noopener">Connect with me ↗</a></div>
+   </div>
+  </aside>
+ </div>
+</section>
+
+<div class="wrap stats" aria-label="Academic and research highlights">
+ <div class="stat"><strong>9.63</strong><span>M.Pharm Grade</span></div>
+ <div class="stat"><strong>8.6</strong><span>B.Pharm Grade</span></div>
+ <div class="stat"><strong>3</strong><span>Research Contributions</span></div>
+ <div class="stat"><strong>2×</strong><span>Academic Merit Awards</span></div>
+</div>
+
+<section id="about"><div class="wrap">
+ <div class="section-head"><div class="kicker">Professional Profile</div><h2>About Me</h2><p>Pharmaceutical sciences graduate with a research-led approach to formulation, analytical testing, documentation and quality.</p></div>
+ <div class="about-grid">
+  <div class="about-copy">
+   <p>I am an M.Pharm graduate specializing in Pharmaceutics, with an interest in pharmaceutical research, analytical development and drug formulation. My academic background includes pharmaceutical formulation, drug delivery systems, pharmaceutical analysis and drug design.</p>
+   <p>I have research experience in colon-targeted drug delivery systems and polyherbal formulations, supported by laboratory evaluation, data recording and scientific reporting. Through industry training and internship exposure, I have developed familiarity with analytical R&D workflows, laboratory practices and quality-focused documentation.</p>
+   <p>I am interested in opportunities across Pharmaceutical R&D, Analytical Research, Formulation Development, Clinical Research, Clinical Data Management, Pharmacovigilance and Regulatory Affairs. I am committed to continuous learning, scientific accuracy and contributing to quality-driven work.</p>
+  </div>
+  <div class="focus-box"><h3>Career Focus</h3><div class="focus-list">
+   <span class="pill">Pharmaceutical R&D</span><span class="pill">Analytical Research</span><span class="pill">Formulation Development</span><span class="pill">Pharmacovigilance</span><span class="pill">Drug Safety Associate</span><span class="pill">Clinical Data Management</span><span class="pill">Clinical Research</span><span class="pill">Regulatory Affairs</span>
+  </div></div>
+ </div>
+</div></section>
+
+<section id="skills" style="background:#fff"><div class="wrap">
+ <div class="section-head"><div class="kicker">Core Competencies</div><h2>Skills & Knowledge</h2><p>Knowledge and practical exposure developed through postgraduate study, research projects, professional training and internships.</p></div>
+ <div class="cards">
+  <article class="card"><div class="icon">01</div><h3>Analytical & Laboratory Techniques</h3><ul><li>HPLC and UV-Visible Spectroscopy</li><li>FT-IR, Karl Fischer and dissolution testing</li><li>Preformulation, stability studies and analytical observations</li><li>Basic LIMS knowledge, sample management and result tracking</li></ul></article>
+  <article class="card"><div class="icon">02</div><h3>Pharmaceutical R&D & Formulation</h3><ul><li>Pharmaceutical formulation and drug delivery systems</li><li>Colon-targeted formulation concepts</li><li>Herbal formulation development and evaluation</li><li>Antimicrobial evaluation, pH, viscosity and foam stability testing</li></ul></article>
+  <article class="card"><div class="icon">03</div><h3>Clinical Data Management</h3><ul><li>Foundational understanding of end-to-end CDM workflows</li><li>CRF/eCRF concepts and database setup</li><li>Edit checks, UAT and data validation concepts</li><li>Data cleaning, discrepancy tracking, query management and data quality checks</li></ul></article>
+  <article class="card"><div class="icon">04</div><h3>Pharmacovigilance & Drug Safety</h3><ul><li>Pharmacovigilance fundamentals and ADR awareness</li><li>Drug safety monitoring concepts</li><li>SAE reconciliation and medical coding concepts</li><li>Introduction to Pharmacovigilance training certificate</li></ul></article>
+  <article class="card"><div class="icon">05</div><h3>Quality & Regulatory Awareness</h3><ul><li>GMP and GLP practices</li><li>ICH guidelines and ICH-GCP awareness</li><li>USFDA and EMA regulatory awareness</li><li>ALCOA+ principles and quality documentation</li></ul></article>
+  <article class="card"><div class="icon">06</div><h3>Documentation & Professional Skills</h3><ul><li>Laboratory records, SOPs and scientific reporting</li><li>Research data documentation and accuracy</li><li>Communication, teamwork and time management</li><li>Attention to detail and problem solving</li></ul></article>
+ </div>
+ <p style="font-size:11px;color:var(--muted);margin-top:14px">Clinical Data Management, Pharmacovigilance and regulatory topics are presented as foundational knowledge areas; no independent industry role in these functions is claimed.</p>
+</div></section>
+
+<section id="education"><div class="wrap">
+ <div class="section-head"><div class="kicker">Academic Background</div><h2>Education</h2><p>Strong academic performance across pharmacy and science education.</p></div>
+ <div class="timeline">
+  <div class="item"><h3>Master of Pharmacy (M.Pharm) · Pharmaceutics</h3><div class="meta">October 2024 – July 2026 · Grade: 9.63</div><p>Jawaharlal Nehru Technological University Anantapur (JNTUA)</p><p>Academic focus: pharmaceutical formulation, drug delivery systems, pharmaceutical analysis and drug design. Activities included academic excellence, pharmaceutical research and professional skill development.</p></div>
+  <div class="item"><h3>Bachelor of Pharmacy (B.Pharm)</h3><div class="meta">July 2020 – May 2024 · Grade: 8.6</div><p>Seven Hills College of Pharmacy, Tirupati</p><p>Academic focus: pharmaceutical sciences, pharmaceutics, pharmaceutical analysis and drug formulation.</p></div>
+  <div class="item"><h3>Intermediate · BiPC</h3><div class="meta">June 2018 – March 2020 · Grade: 8.7</div><p>Sri Gayatri Junior College, Andhra Pradesh</p></div>
+  <div class="item"><h3>Secondary School Certificate (SSC)</h3><div class="meta">June 2017 – April 2018 · Grade: 10.0</div><p>Sri Guru Raghavendra High School, Kadapa</p></div>
+ </div>
+</div></section>
+
+<section id="experience" style="background:#fff"><div class="wrap">
+ <div class="section-head"><div class="kicker">Professional Experience</div><h2>Internship & Industry Training Experience</h2><p>Exposure to pharmaceutical skill development, analytical research, laboratory operations and manufacturing practices.</p></div>
+ <div class="timeline">
+  <div class="item"><h3>Skill Development Center Trainee · Industry Training</h3><div class="meta">Aurobindo Pharma Ltd. – Skill Development Center (ASDC) · July 2026 – December 2026 · Hyderabad</div><p>Completed industry-oriented skill development training focused on strengthening pharmaceutical industry knowledge and technical competencies.</p><ul><li>Gained exposure to pharmaceutical manufacturing and research and development processes.</li><li>Learned analytical techniques and laboratory operations used in the pharmaceutical industry.</li><li>Developed knowledge of Good Manufacturing Practices (GMP), Good Laboratory Practices (GLP) and quality systems.</li><li>Built understanding of pharmaceutical documentation practices, laboratory records and quality assurance procedures.</li></ul></div>
+  <div class="item"><h3>Analytical Research & Development Intern</h3><div class="meta">Annora Pharma Private Limited · November 2025 – April 2026 · Hyderabad · On-site</div><p>Completed an internship with exposure to pharmaceutical analytical research and laboratory practices.</p><ul><li>Developed understanding of analytical R&D workflows and pharmaceutical testing.</li><li>Gained exposure to laboratory documentation and quality-focused practices.</li><li>Strengthened knowledge of pharmaceutical analysis and research procedures.</li><li>Worked with analytical techniques including HPLC, UV spectroscopy and FT-IR, as described in the original experience record.</li></ul></div>
+  <div class="item"><h3>API Manufacturing Intern</h3><div class="meta">SLR Pharma Pvt. Ltd. · January 2024 – March 2024</div><p>Industry exposure to API manufacturing and pharmaceutical production processes.</p><ul><li>Observed quality control procedures and manufacturing practices aligned with GMP.</li><li>Gained exposure to production documentation and batch manufacturing records (BMRs).</li></ul></div>
+  
+ </div>
+</div></section>
+
+<section id="research"><div class="wrap">
+ <div class="section-head"><div class="kicker">Selected Academic Work</div><h2>Research Projects</h2><p>Formulation development, pharmaceutical evaluation and scientific documentation.</p></div>
+ <div class="cards">
+  <article class="card project"><div class="tag">M.Pharm Research Project</div><h3>Formulation and Evaluation of Colon-Targeted Matrix Tablets of Emorfazone</h3><ul><li>Developed a colon-targeted drug delivery system using pH-dependent polymers.</li><li>Conducted FT-IR compatibility studies and preformulation analysis.</li><li>Performed dissolution studies under simulated gastrointestinal conditions.</li><li>Executed accelerated stability studies with reference to ICH guidelines.</li><li>Documented experimental observations, analysed data and prepared scientific reports.</li></ul></article>
+  <article class="card project"><div class="tag">Formulation Research Project</div><h3>Formulation and Evaluation of Polyherbal Handwash</h3><ul><li>Developed eight herbal formulations using medicinal plant ingredients including Neem, Tulsi, Guava, Beetroot and Mint.</li><li>Evaluated physical appearance, pH, viscosity, foam stability, surface tension, solid content and dirt dispersion.</li><li>Antibacterial and antifungal activity was investigated using agar diffusion methods.</li><li>Documented findings and contributed to research publication and project reporting.</li></ul></article>
+ </div>
+</div></section>
+
+<section id="publications" style="background:#fff"><div class="wrap">
+ <div class="section-head"><div class="kicker">Research Contributions</div><h2>Publications</h2><p>Two published research contributions and one manuscript submission, with publication status clearly identified.</p></div>
+ <div class="publications">
+  <div class="pub"><b>Formulation and Evaluation of Poly Herbal Hand wash</b><br>Niranjan Babu M., Sanjeeva Kumar Avvari, Chandra Sekhar R., Udaya Sree B. and co-authors · <i>Indian Journal of Natural Sciences</i>, Volume 15, Issue 85, August 2024.<br>Research on eight polyherbal handwash formulations and evaluation of physical, physicochemical and antimicrobial properties.<br><a href="https://tnsroindia.org.in/JOURNAL/issue85/ISSUE%2085%20-%20AUG%202024%20-%20FULL%20TEXT%20PART%2001.pdf" target="_blank" rel="noopener">Read published paper (PDF) ↗</a></div>
+  <div class="pub"><b>Role of Herbs Used in Poly Herbal Handwash – An Updated Review</b><br>Sanjeeva Kumar A., Udaya Sree B. and co-authors · <i>International Journal of Novel Research and Development (IJNRD)</i>, Volume 8, Issue 12, December 2023, pages d849–d866.<br>A review of medicinal herbs used in polyherbal handwash and their relevance to hand hygiene and infection prevention.<br><a href="https://ijnrd.org/viewpaperforall.php?paper=IJNRD2312396" target="_blank" rel="noopener">View publication ↗</a> · <a href="https://ijnrd.org/papers/IJNRD2312396.pdf" target="_blank" rel="noopener">Download paper (PDF) ↗</a></div>
+  <div class="pub"><b>Formulation and Evaluation of Colon Targeted Matrix Coated Tablets of Emorfazone</b><br>Boreddy Udayasree, K. Sudhakara and Dr. Bestha Chakrapani · Submitted to the <i>European Journal of Clinical Pharmacy</i>.<br><small>Manuscript submitted; not presented as a published article.</small></div>
+ </div>
+</div></section>
+
+<section id="certification"><div class="wrap">
+ <div class="section-head"><div class="kicker">Professional Learning</div><h2>Certification</h2></div>
+ <div class="cert"><div class="cert-mark">✓</div><div><h3>Introduction to Pharmacovigilance (PV)</h3><p>SafeMeds Academy · Completed December 13, 2026 · Certificate ID: SMA-319849392EBD</p><a href="https://safemedsacademy.com/certificates/SMA-319849392EBD" target="_blank" rel="noopener">View verified certificate ↗</a></div></div>
+ <p style="font-size:10px;color:var(--muted);margin-top:10px">The certificate confirms completion of training; it is not a professional licence, university degree, regulatory authority approval or employer endorsement.</p>
+</div></section>
+
+<section style="background:#fff" id="achievements"><div class="wrap">
+ <div class="section-head"><div class="kicker">Recognition</div><h2>Achievements & Awards</h2></div>
+ <div class="cards">
+  <div class="card"><h3>Academic Merit Award</h3><p>Recognised for academic excellence and strong performance during the M.Pharm programme; received academic merit recognition on two occasions as stated in the CV.</p></div>
+  <div class="card"><h3>M.Pharm Academic Topper</h3><p>Achieved a grade of 9.63 in the Master of Pharmacy programme.</p></div>
+  <div class="card"><h3>Research Publications</h3><p>Contributed to two published pharmaceutical research papers and one submitted manuscript.</p></div>
+  <div class="card"><h3>Research & Documentation</h3><p>Academic research experience in formulation evaluation, laboratory testing, data analysis and scientific reporting.</p></div>
+ </div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+ <div class="footer-grid">
+  <div><div class="kicker">Let’s Connect</div><h2>Interested in pharmaceutical research, clinical research and drug safety opportunities.</h2><p>Open to connecting with recruiters, pharmaceutical teams, CROs and life-sciences professionals.</p></div>
+  <div class="contact-links">
+   <a href="mailto:udaysriboreddy@gmail.com">✉ &nbsp;udaysriboreddy@gmail.com</a>
+   <a href="tel:+919652131431">☎ &nbsp;+91 96521 31431</a>
+   <a href="https://www.linkedin.com/in/boreddy-udayasree" target="_blank" rel="noopener">in &nbsp;LinkedIn Profile ↗</a>
+   <span>⌖ &nbsp;Hyderabad, Telangana, India</span>
+  </div>
+ </div>
+ <div class="fine">© 2026 Boreddy Udayasree · Professional Portfolio</div>
+</div></footer>
+</body>
+</html>
