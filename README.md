@@ -1,0 +1,1 @@
+A professional portfolio showcasing Boreddy Udayasree's M.Pharm background, pharmaceutical research, analytical R&D experience, formulation development, clinical research interests, pharmacovigilance knowledge, internships, publications and academic achievements.
